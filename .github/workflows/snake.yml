@@ -1,0 +1,78 @@
+name: Generate contribution snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 3 * * *'
+  push:
+    paths:
+      - '.github/workflows/snake.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Create output folder
+        run: mkdir -p dist
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=#0969da
+            dist/snake-dark.svg?palette=github-dark&color_snake=#58a6ff
+
+      - name: Check generated SVGs
+        run: |
+          test -s dist/snake-light.svg
+          test -s dist/snake-dark.svg
+
+      - name: Upload snake assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: contribution-snake
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 5
+    steps:
+      - name: Checkout the profile repository
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Download snake assets
+        uses: actions/download-artifact@v4
+        with:
+          name: contribution-snake
+          path: assets/snake
+
+      - name: Publish animation
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/snake/*.svg
+          if git diff --cached --quiet; then
+            echo 'Snake assets are up to date.'
+            exit 0
+          fi
+          git commit -m 'Refresh contribution snake'
+          git push
