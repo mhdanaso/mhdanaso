@@ -37,3 +37,48 @@ jobs:
           const tail = original.slice(start);
           const nextHeading = tail.slice(1).search(/^## /m);
           const end = nextHeading < 0 ? original.length : start + 1 + nextHeading;
+          const section = original.slice(start, end);
+          const files = new Map();
+
+          const updated = section.replace(/<img\b[^>]*\bsrc="https:\/\/img\.shields\.io\/static\/v1\?[^"\n]+"[^>]*>/g, tag => {
+            const src = tag.match(/\bsrc="([^"]+)"/)[1];
+            const params = new URL(src.replaceAll('&amp;', '&')).searchParams;
+            const label = params.get('message');
+            if (!label) throw new Error('A badge has no name: ' + src);
+            const slug = params.get('logo');
+            const icon = slug && (logos.get(slug) || (aliases[slug] || []).map(s => logos.get(s)).find(Boolean));
+            if (slug && !icon) console.warn('No upstream logo found for ' + label + '; preserving its name.');
+            const w = Number(tag.match(/\bwidth="(\d+)"/)?.[1] || 100);
+            const h = Number(tag.match(/\bheight="(\d+)"/)?.[1] || 31);
+            const color = /^[0-9a-f]{6}$/i.test(params.get('logoColor') || '') ? '#' + params.get('logoColor') : '#E6EDF3';
+            const iconSize = Math.round(h * .61);
+            const iconX = 7;
+            const labelX = icon ? (iconX + iconSize + 5 + w - 5) / 2 : w / 2;
+            const logo = icon ? `<g transform="translate(${iconX} ${(h-iconSize)/2}) scale(${iconSize/24})" fill="${color}"><path d="${escape(icon.path)}"/></g>` : '';
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${escape(label)}"><title>${escape(label)}</title><rect width="${w}" height="${h}" rx="5" fill="#21262d"/>${logo}<text x="${labelX}" y="${h/2+5.4}" fill="#f0f6fc" font-family="Verdana, Arial, sans-serif" font-size="${Math.round(h*.48)}" text-anchor="middle">${escape(label)}</text></svg>\n`;
+            const name = label.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') + '.svg';
+            if (files.has(name)) throw new Error('Duplicate badge filename: ' + name);
+            files.set(name, svg);
+            return tag.replace(src, './' + dir + '/' + name);
+          });
+
+          if (!files.size) {
+            if (section.includes('./assets/tech/')) { console.log('Badges are already local.'); process.exit(0); }
+            throw new Error('No matching Shields badges found. README left unchanged.');
+          }
+          fs.mkdirSync(dir, {recursive: true});
+          for (const [name, svg] of files) fs.writeFileSync(path.join(dir, name), svg);
+          fs.writeFileSync(readme, original.slice(0,start) + updated + original.slice(end));
+          console.log(`Generated ${files.size} local badges.`);
+          JS
+          node "$RUNNER_TEMP/profile-badges/repair.mjs"
+      - name: Commit local assets
+        shell: bash
+        run: |
+          git add README.md
+          if [ -d assets/tech ]; then git add assets/tech; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Store profile technology badges locally'
+          git push
