@@ -10,8 +10,8 @@ jobs:
   repair:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: '22'
       - name: Install technology logos
@@ -32,12 +32,8 @@ jobs:
           const readme = 'README.md';
           const dir = 'assets/tech';
           const original = fs.readFileSync(readme, 'utf8');
-          const start = original.search(/^## Tech Stack.*$/m);
-          if (start < 0) throw new Error('Tech Stack section not found. README left unchanged.');
-          const tail = original.slice(start);
-          const nextHeading = tail.slice(1).search(/^## /m);
-          const end = nextHeading < 0 ? original.length : start + 1 + nextHeading;
-          const section = original.slice(start, end);
+          // Match only the badge provider URL, independent of heading or surrounding HTML.
+          const section = original;
           const files = new Map();
 
           const updated = section.replace(/<img\b[^>]*\bsrc="https:\/\/img\.shields\.io\/static\/v1\?[^"\n]+"[^>]*>/g, tag => {
@@ -64,11 +60,11 @@ jobs:
 
           if (!files.size) {
             if (section.includes('./assets/tech/')) { console.log('Badges are already local.'); process.exit(0); }
-            throw new Error('No matching Shields badges found. README left unchanged.');
+            throw new Error('No Shields static/v1 badge image links found. README left unchanged.');
           }
           fs.mkdirSync(dir, {recursive: true});
           for (const [name, svg] of files) fs.writeFileSync(path.join(dir, name), svg);
-          fs.writeFileSync(readme, original.slice(0,start) + updated + original.slice(end));
+          fs.writeFileSync(readme, updated);
           console.log(`Generated ${files.size} local badges.`);
           JS
           node "$RUNNER_TEMP/profile-badges/repair.mjs"
