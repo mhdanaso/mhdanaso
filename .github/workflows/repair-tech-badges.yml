@@ -1,0 +1,39 @@
+name: Repair profile tech badges
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install technology logos
+        run: npm install --prefix "$RUNNER_TEMP/profile-badges" --no-save --ignore-scripts simple-icons@latest
+      - name: Generate local SVG badges and update README
+        shell: bash
+        run: |
+          cat > "$RUNNER_TEMP/profile-badges/repair.mjs" <<'JS'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import * as simpleIcons from 'simple-icons';
+
+          const logos = new Map(Object.values(simpleIcons)
+            .filter(icon => icon && typeof icon.slug === 'string' && typeof icon.path === 'string')
+            .map(icon => [icon.slug, icon]));
+          const aliases = { css: ['css3'], framer: ['framer'], reactquery: ['tanstack'], googlegemini: ['gemini'] };
+          const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&apos;'}[c]));
+          const readme = 'README.md';
+          const dir = 'assets/tech';
+          const original = fs.readFileSync(readme, 'utf8');
+          const start = original.search(/^## Tech Stack.*$/m);
+          if (start < 0) throw new Error('Tech Stack section not found. README left unchanged.');
+          const tail = original.slice(start);
+          const nextHeading = tail.slice(1).search(/^## /m);
+          const end = nextHeading < 0 ? original.length : start + 1 + nextHeading;
