@@ -13,43 +13,43 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mhdanaso/fieldwork-platform"><b>Fieldwork</b></a> &nbsp;&middot;&nbsp; <a href="https://fieldwork-platform.vercel.app/">Live demo</a><br />
-      Web3 collaboration prototype with wallet sign-in, project briefs, private messages, escrow and dispute resolution on Base Sepolia testnet.<br /><br />
-      <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js" title="Next.js" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" title="React" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="TypeScript" title="TypeScript" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" alt="Supabase" title="Supabase" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=solidity&amp;theme=dark" alt="Solidity" title="Solidity" width="20" height="20" />
+      <a href="https://github.com/mhdanaso/fieldwork-platform"><img src="https://raw.githubusercontent.com/mhdanaso/Portfolio/main/public/art/fieldwork-preview.jpg" alt="Fieldwork homepage with project briefs and interactive agreement preview" width="100%" /></a>
+      <p><sub>WEB3 / COLLABORATION</sub></p>
+      <h3><a href="https://github.com/mhdanaso/fieldwork-platform">Fieldwork</a></h3>
+      <p>Find collaborators, agree on deliverables and track escrow settlements. Wallet sign-in, private messages and dispute resolution on Base Sepolia testnet.</p>
+      <p><img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js" title="Next.js" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="TypeScript" title="TypeScript" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" alt="Supabase" title="Supabase" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=solidity&amp;theme=dark" alt="Solidity" title="Solidity" width="20" height="20" /></p>
+      <p><a href="https://github.com/mhdanaso/fieldwork-platform">Source code &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://fieldwork-platform.vercel.app/">Live demo &nearr;</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mhdanaso/ProofPatch"><b>ProofPatch</b></a> &nbsp;&middot;&nbsp; <a href="https://patchproof-pi.vercel.app/">Live demo</a><br />
-      Incident review workspace with alert and GitHub change evidence, optional AI analysis, human approval and recorded verification checks.<br /><br />
-      <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" title="Python" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" alt="FastAPI" title="FastAPI" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" alt="SQLite" title="SQLite" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" title="JavaScript" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML" title="HTML" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS" title="CSS" width="20" height="20" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mhdanaso/Subverse"><b>Subverse</b></a><br />
-      Subscription management MVP for customers, product plans, invoices, manual payment records and revenue summaries, with a protected FastAPI backend.<br /><br />
-      <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" title="React" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" alt="Vite" title="Vite" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" title="Python" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" alt="FastAPI" title="FastAPI" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" alt="Supabase" title="Supabase" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" alt="PostgreSQL" title="PostgreSQL" width="20" height="20" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mhdanaso/HirePilot"><b>HirePilot</b></a><br />
-      Flutter mock interview app and Django recruiter dashboard with TF-IDF answer scoring, optional computer vision, candidate ranking and interview scheduling.<br /><br />
-      <img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" alt="Flutter" title="Flutter" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=dart&amp;theme=dark" alt="Dart" title="Dart" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=django&amp;theme=dark" alt="Django" title="Django" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" title="Python" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=opencv&amp;theme=dark" alt="OpenCV" title="OpenCV" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=tensorflow&amp;theme=dark" alt="TensorFlow" title="TensorFlow" width="20" height="20" />
+      <a href="https://github.com/mhdanaso/ProofPatch"><img src="https://raw.githubusercontent.com/mhdanaso/Portfolio/main/public/art/proofpatch-ui.webp" alt="ProofPatch incident response workspace with evidence and human review controls" width="100%" /></a>
+      <p><sub>DEVOPS / INCIDENT REVIEW</sub></p>
+      <h3><a href="https://github.com/mhdanaso/ProofPatch">ProofPatch</a></h3>
+      <p>Bring alerts, GitHub changes and incident evidence into one review workflow. Optional AI analysis, human approval and recorded verification checks.</p>
+      <p><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" title="Python" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" alt="FastAPI" title="FastAPI" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" alt="SQLite" title="SQLite" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" title="JavaScript" width="20" height="20" /></p>
+      <p><a href="https://github.com/mhdanaso/ProofPatch">Source code &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://patchproof-pi.vercel.app/">Live demo &nearr;</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mhdanaso/Portfolio"><b>Developer Portfolio</b></a> &nbsp;&middot;&nbsp; <a href="https://portfolio-anaso.vercel.app/">Live demo</a><br />
-      Personal portfolio with Gallery, blueprint-style Plan and interactive Dev modes, project case studies, light and dark themes, and motion preferences.<br /><br />
-      <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" title="JavaScript" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML" title="HTML" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS" title="CSS" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" alt="Vite" title="Vite" width="20" height="20" />
+      <a href="https://github.com/mhdanaso/Subverse"><img src="https://raw.githubusercontent.com/mhdanaso/Portfolio/main/public/art/subverse-ui.webp" alt="Subverse subscription management sign-in interface" width="100%" /></a>
+      <p><sub>FULL STACK / SUBSCRIPTIONS</sub></p>
+      <h3><a href="https://github.com/mhdanaso/Subverse">Subverse</a></h3>
+      <p>Manage customers, product plans, subscriptions and invoices in a shared workspace. Track manual payment records and revenue through a protected FastAPI backend.</p>
+      <p><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" title="React" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" alt="FastAPI" title="FastAPI" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" alt="Supabase" title="Supabase" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" alt="PostgreSQL" title="PostgreSQL" width="20" height="20" /></p>
+      <p><a href="https://github.com/mhdanaso/Subverse">Source code &rarr;</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mhdanaso/network-intrusion-detection"><b>Network Intrusion Detection</b></a><br />
-      NSL-KDD classification project with preprocessing, model training and evaluation modules, plus a Streamlit dashboard for exploring predictions.<br /><br />
-      <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" title="Python" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=sklearn&amp;theme=dark" alt="scikit-learn" title="scikit-learn" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=tensorflow&amp;theme=dark" alt="TensorFlow" title="TensorFlow" width="20" height="20" />
+      <a href="https://github.com/mhdanaso/HirePilot"><img src="https://raw.githubusercontent.com/mhdanaso/Portfolio/main/public/art/hirepilot-ui.webp" alt="HirePilot interview preparation website sign-in interface" width="100%" /></a>
+      <p><sub>MOBILE / APPLIED AI</sub></p>
+      <h3><a href="https://github.com/mhdanaso/HirePilot">HirePilot</a></h3>
+      <p>Practice job-specific interviews in Flutter and review candidates in Django. TF-IDF answer scoring, optional computer vision, ranking and interview scheduling.</p>
+      <p><img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" alt="Flutter" title="Flutter" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=django&amp;theme=dark" alt="Django" title="Django" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" title="Python" width="20" height="20" />&#8201;<img src="https://skillicons.dev/icons?i=opencv&amp;theme=dark" alt="OpenCV" title="OpenCV" width="20" height="20" /></p>
+      <p><a href="https://github.com/mhdanaso/HirePilot">Source code &rarr;</a></p>
     </td>
   </tr>
 </table>
 <p>
-  <b>More projects:</b> <a href="https://github.com/mhdanaso/ContactFlow">ContactFlow</a> &nbsp;&middot;&nbsp; <a href="https://github.com/mhdanaso/cafe-project">Cafe Project</a> &nbsp;&middot;&nbsp; <a href="https://github.com/MrNihalT/envi-9">ENVI 9</a>
+  <b>More projects:</b> <a href="https://github.com/mhdanaso/Portfolio">Portfolio</a> &nbsp;&middot;&nbsp; <a href="https://github.com/mhdanaso/network-intrusion-detection">Network Intrusion Detection</a> &nbsp;&middot;&nbsp; <a href="https://github.com/mhdanaso/ContactFlow">ContactFlow</a> &nbsp;&middot;&nbsp; <a href="https://github.com/mhdanaso/cafe-project">Cafe Project</a> &nbsp;&middot;&nbsp; <a href="https://github.com/MrNihalT/envi-9">ENVI 9</a>
 </p>
 <p align="right"><a href="https://github.com/mhdanaso?tab=repositories">All repositories &rarr;</a></p>
 
