@@ -80,7 +80,11 @@
 </p>
 <p>
   <b>Web3</b><br />
-  <img src="https://skillicons.dev/icons?i=solidity&amp;theme=dark" alt="Solidity" title="Solidity" width="20" height="20" /> Solidity &nbsp;&middot;&nbsp; Base Sepolia &nbsp;&middot;&nbsp; viem &nbsp;&middot;&nbsp; Hardhat &nbsp;&middot;&nbsp; OpenZeppelin
+  <img src="https://skillicons.dev/icons?i=solidity&amp;theme=dark" alt="Solidity" title="Solidity" width="24" height="24" /> Solidity &nbsp;&nbsp;
+  <img src="https://avatars.githubusercontent.com/u/16627100?s=200&amp;v=4" alt="Base" title="Base Sepolia testnet" width="24" height="24" /> Base Sepolia &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hardhat/hardhat-original.svg" alt="Hardhat" title="Hardhat" width="24" height="24" /> Hardhat &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/openzeppelin/4E5EE4" alt="OpenZeppelin" title="OpenZeppelin" width="24" height="24" /> OpenZeppelin &nbsp;&nbsp;
+  <img src="https://viem.sh/logo-light-hug.svg" alt="viem" title="viem" width="42" height="24" />
 </p>
 <p>
   <b>Tools &amp; Deployment</b><br />
